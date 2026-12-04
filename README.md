@@ -1,3 +1,4 @@
+**link..https://colab.research.google.com/drive/1ZKWoKJ_oKRNrWQn03t8Y7AKmCgOhiu89**<br>
 # Python-Assignment-3-While-Loop-For-loop-and-Function1<br>
 **Loops in Python**<br>
 Loops are used to execute a block of code repeatedly until a condition is met or all items in a sequence are processed. The main types are For loops (iterating over sequences) and While loops (executing code based on a condition).<br>
