@@ -25,7 +25,7 @@ n Python, a function is a reusable block of code that performs a specific task a
 
 You create a function using the def keyword, followed by a name, parentheses (), and a colon :. The code inside the function must be indented. To run it, you call the function by its name followed by parentheses.<BR>
 python
-# Defining the function<BR>
+** Defining the function**<BR>
 def greet():<BR>
     print("Hello, welcome to Python!")<BR>
 
